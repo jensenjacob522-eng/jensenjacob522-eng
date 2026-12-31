@@ -1,8 +1,7 @@
 # Jake Jensen
 
-Sports science at Point Loma Nazarene University (M.S. Kinesiology, Biomechanics).
-I help lead the biomechanics lab and the baseball analytics team, and I build the tools that turn
-motion capture, force plates, TrackMan and high-speed video into reports coaches and players use.
+Sports science graduate assistant at Point Loma Nazarene University (M.S. Kinesiology, Biomechanics).
+I build tools and develop research projects in the biomechanics lab, lead our baseball analytics team, and I'm the sports science GA for 11 teams. 
 
 **What's here**
 - **seam-tracker** (private, ask me for access): 3D seam orientation from one Edgertronic camera, checked against Qualisys and TrackMan
