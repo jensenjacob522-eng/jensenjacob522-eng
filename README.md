@@ -9,5 +9,3 @@ I build tools and develop research projects in the biomechanics lab, lead our ba
 - **cmj-batspeed-transfer**: CMJ height vs. bat speed across competitive levels (regression)
 - **mlb-spin-inefficiency-day-vs-night**: spin efficiency in day vs. night MLB games
 - **baseball-analytics-scouting-report**: automated MLB hitter scouting reports from Statcast data
-
-**Tools:** Python, Visual3D, R, JavaScript
