@@ -5,7 +5,6 @@ I build tools and develop research projects in the biomechanics lab, lead our ba
 
 **What's here**
 - **seam-tracker** (private, ask me for access): 3D seam orientation from one Edgertronic camera, checked against Qualisys and TrackMan
-- **PLNU-Baseball-Player-Report** (private, ask me for access): athlete physical profile report (demo athletes, no real data)
 - **cmj-batspeed-transfer**: CMJ height vs. bat speed across competitive levels (regression)
 - **mlb-spin-inefficiency-day-vs-night**: spin efficiency in day vs. night MLB games
 - **baseball-analytics-scouting-report**: automated MLB hitter scouting reports from Statcast data
